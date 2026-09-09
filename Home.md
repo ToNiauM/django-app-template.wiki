@@ -1,1 +1,1 @@
-Welcome to the django-app-template wiki!
+Bem Vindo ao django-app-template Wiki!
